@@ -1,0 +1,10 @@
+{
+  "name": "File-O-Matic Assistant",
+  "description": "AI-powered file management automation assistant that understands natural language to create and manage files.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
